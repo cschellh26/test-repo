@@ -1,2 +1,2 @@
 # test-repo
-taht is my first github repository
+that is my first github repository
